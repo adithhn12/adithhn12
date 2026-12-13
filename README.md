@@ -6,34 +6,34 @@ I'm interested in building practical projects with AI, machine learning, creativ
 
 ## 🚀 Featured Projects
 
-### 🤖 DocuChat
+### 📚 [ResearchMate-AI](https://github.com/adithhn12/ResearchMate-AI)
+RAG-powered academic research assistant for multi-document querying, paper comparison, literature gap analysis, and automated literature reviews with citations.
+
+### ☕ [CoffeeEstate-AI](https://github.com/adithhn12/CoffeeEstate-AI)
+AI-powered coffee estate management system for cherry ripeness detection, labour optimization, wildlife monitoring, and harvest management using Faster R-CNN and YOLOv8.
+
+### 🤖 [DocuChat](https://github.com/adithhn12/DocuChat)
 Multi-document AI chatbot using RAG for intelligent document querying.
 
-### 🛰️ Satellite Land Classification
-Machine learning project for classifying satellite imagery into
-different land-cover categories using the EuroSAT dataset.
+### 🛰️ [Satellite Land Classification](https://github.com/adithhn12/Satellite-Land-Classification)
+Machine learning project for classifying satellite imagery into different land-cover categories using the EuroSAT dataset.
 
-### ☕ CoffeeEstate-AI — In Progress
-A coffee estate computer vision project that uses YOLOv8 to detect cherry ripeness and provide harvest guidance.
-
-### 📸 SmartSnap-Hybrid
+### 📸 [SmartSnap-Hybrid](https://github.com/adithhn12/SmartSnap-Hybrid)
 A photo assessment tool that combines computer vision, Random Forest, and fuzzy logic to recommend whether an image should be kept, recovered, or retaken.
 
-### 🌊 AquaSphere — Hackathon
+### 🌊 [AquaSphere — Hackathon](https://github.com/adithhn12/AquaSphere)
 Hackathon project focused on intelligent water-resource management.
 
-### 🏭 OrderFlow — Hackathon
-AI-powered assistant for manufacturing workflows, developed using
-the Gemini API.
+### 🏭 [OrderFlow — Hackathon](https://github.com/adithhn12/OrderFlow)
+AI-powered assistant for manufacturing workflows, developed using the Gemini API.
 
-### 🎮 Tales of Everwood
+### 🎮 [Tales of Everwood](https://github.com/adithhn12/Tales-of-Everwood)
 A top-down fantasy RPG built with Godot featuring combat, enemy AI, XP progression and level-up mechanics.
 
-### 🎮 SkyRunner
-A 2D platformer game built with Godot featuring platforming,
-level progression and exploration.
+### 🎮 [SkyRunner](https://github.com/adithhn12/SkyRunner)
+A 2D platformer game built with Godot featuring platforming, level progression and exploration.
 
-### 👟 RetroSneaks
+### 👟 [RetroSneaks](https://github.com/adithhn12/RetroSneaks)
 Sneaker e-commerce website with a modern shopping experience.
 
 ## 🛠️ Technologies
@@ -50,8 +50,8 @@ Sneaker e-commerce website with a modern shopping experience.
 
 I also build and publish games using Godot and GDScript.
 
-- **[Sky Runner](https://renrun12.itch.io/sky-runner)** — A 2D platformer featuring coins, obstacles, and challenging levels.
 - **[Tales of Everwood](https://renrun12.itch.io/tales-of-everwood)** — A top-down fantasy RPG featuring combat, enemies, and character progression.
+- **[Sky Runner](https://renrun12.itch.io/sky-runner)** — A 2D platformer featuring coins, obstacles, and challenging levels.
 
 **[🎮 Visit my itch.io profile](https://renrun12.itch.io/)**
 
