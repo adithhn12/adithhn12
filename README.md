@@ -9,11 +9,11 @@ I'm interested in building practical projects with AI, machine learning, creativ
 ### ☕ [CoffeeEstate-AI](https://github.com/adithhn12/CoffeeEstate-AI)
 AI-powered coffee estate management system for cherry ripeness detection, labour optimization, wildlife monitoring, and harvest management using Faster R-CNN and YOLOv8.
 
-### 📚 [ResearchMate-AI](https://github.com/adithhn12/ResearchMate-AI)
-RAG-powered academic research assistant for multi-document querying, paper comparison, literature gap analysis, and automated literature reviews with citations.
-
 ### 🤖 [DocuChat](https://github.com/adithhn12/DocuChat)
 Multi-document AI chatbot using RAG for intelligent document querying.
+
+### 📚 [ResearchMate-AI](https://github.com/adithhn12/ResearchMate-AI)
+RAG-powered academic research assistant for multi-document querying, paper comparison, literature gap analysis, and automated literature reviews with citations.
 
 ### 🛰️ [Satellite Land Classification](https://github.com/adithhn12/Satellite-Land-Classification)
 Machine learning project for classifying satellite imagery into different land-cover categories using the EuroSAT dataset.
