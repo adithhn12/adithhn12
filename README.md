@@ -12,11 +12,11 @@ AI-powered coffee estate management system for cherry ripeness detection, labour
 ### 🤖 [DocuChat](https://github.com/adithhn12/DocuChat)
 Multi-document AI chatbot using RAG for intelligent document querying.
 
-### 📚 [ResearchMate-AI](https://github.com/adithhn12/ResearchMate-AI)
-RAG-powered academic research assistant for multi-document querying, paper comparison, literature gap analysis, and automated literature reviews with citations.
-
 ### 🛰️ [Satellite Land Classification](https://github.com/adithhn12/Satellite-Land-Classification)
 Machine learning project for classifying satellite imagery into different land-cover categories using the EuroSAT dataset.
+
+### 📚 [ResearchMate-AI](https://github.com/adithhn12/ResearchMate-AI)
+RAG-powered academic research assistant for multi-document querying, paper comparison, literature gap analysis, and automated literature reviews with citations.
 
 ### 📸 [SmartSnap-Hybrid](https://github.com/adithhn12/SmartSnap-Hybrid)
 A photo assessment tool that combines computer vision, Random Forest, and fuzzy logic to recommend whether an image should be kept, recovered, or retaken.
