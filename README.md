@@ -6,7 +6,7 @@ I'm interested in building practical projects with AI, machine learning, creativ
 
 ## 🚀 Featured Projects
 
-### ☕ [CoffeeEstate-AI](https://github.com/adithhn12/CoffeeEstate-AI)
+### ☕ [TherizoAI](https://github.com/adithhn12/Therizo-AI)
 AI-powered coffee estate management system for cherry ripeness detection, labour optimization, wildlife monitoring, and harvest management using Faster R-CNN and YOLOv8.
 
 ### 🤖 [DocuChat](https://github.com/adithhn12/DocuChat)
